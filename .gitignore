@@ -1,0 +1,93 @@
+# ---------------------------------------------------------------------------
+# RULE #1: Nothing from the game (or any other proprietary source) is ever
+# committed. Everything is built from files the user supplies at runtime.
+# See VIctory-Belobug-AMD/docs/asset-policy.md.
+# ---------------------------------------------------------------------------
+
+# Build outputs
+**/target/
+**/tests/fixtures/*/target/
+
+# Unmodified upstream reference clone & local-only session notes / backups
+/cool_fox/
+/HANDOVER_CLAUDE.md
+*.bak
+
+# Local user configuration & state (contains local paths/overrides)
+**/victory.toml
+/launcher/settings.json
+/launcher/extra-settings.txt
+/launcher/guide-work/
+
+# Places people tend to drop data into — keep data outside the repo
+**/game/
+**/games/
+**/assets/
+**/data/
+**/dump/
+**/dumps/
+**/extracted/
+**/cache/
+**/out/
+**/captures*/
+**/play-captures/
+**/compare/
+
+# Executables, libraries, symbols, logs, screenshots
+*.exe
+*.dll
+*.pdb
+*.lib
+*.sys
+*.obj
+*.exp
+*.ilk
+*.log
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webp
+
+# Console packages and containers
+*.xvd
+*.xvc
+*.msixvc
+*.xsp
+*.cab
+*.msi
+
+# Typical game data & derived artifacts
+*.bin
+!/VIctory-Belobug-AMD/crates/victory-formats/src/bcpack-tables.bin
+*.dat
+*.pak
+*.rpf
+*.dds
+*.ktx
+*.ktx2
+*.dxbc
+*.dxil
+*.cso
+*.spv
+*.wav
+*.xma
+*.ogg
+*.opus
+*.mp3
+*.mp4
+*.bik
+*.bk2
+*.awc
+*.zip
+*.7z
+*.rar
+
+# Editor / OS noise
+.vs/
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
